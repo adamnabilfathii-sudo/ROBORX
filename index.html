@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROBORX</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f8;
+  color: #222;
+}
+header {
+  height: 64px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  position: sticky;
+  top: 0;
+}
+.logo { font-size: 25px; font-weight: 900; }
+.search {
+  padding: 11px;
+  width: 35%;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+}
+.layout { display: flex; }
+aside {
+  width: 210px;
+  background: white;
+  min-height: calc(100vh - 64px);
+  padding: 20px;
+  border-right: 1px solid #eee;
+}
+aside a {
+  display: block;
+  padding: 13px;
+  color: #333;
+  text-decoration: none;
+  border-radius: 8px;
+}
+aside a:hover { background: #eee; }
+main { padding: 30px; flex: 1; }
+h1 { font-size: 32px; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 18px;
+}
+.game {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+.thumb {
+  height: 130px;
+  display: grid;
+  place-items: center;
+  font-size: 50px;
+  background: #dedaff;
+}
+.game h3 { margin: 12px; }
+.game p { margin: 0 12px 14px; color: #777; font-size: 13px; }
+@media(max-width:600px) {
+  aside { width: 125px; padding: 8px; }
+  main { padding: 15px; }
+  .search { width: 40%; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">ROBORX</div>
+  <input class="search" placeholder="Search experiences...">
+  <strong>Sign in</strong>
+</header>
+<div class="layout">
+<aside>
+  <a href="#">🏠 Home</a>
+  <a href="#">🎮 Discover</a>
+  <a href="#">👤 Avatar</a>
+  <a href="#">🛍 Marketplace</a>
+  <a href="#">👥 Friends</a>
+  <a href="#">⚙ Settings</a>
+</aside>
+<main>
+  <h1>Welcome to ROBORX</h1>
+  <p>Your world. Your imagination.</p>
+  <h2>Discover experiences</h2>
+  <div class="games">
+    <div class="game">
+      <div class="thumb">🎮</div>
+      <h3>No games yet</h3>
+      <p>Be the first creator!</p>
+    </div>
+  </div>
+</main>
+</div>
+</body>
+</html>
